@@ -4,6 +4,8 @@ A warehouse yard you run from the browser, in 3D. Trucks arrive, need a bay, get
 forklifts and leave; your job is to keep that moving, spend what it earns on a better yard, and grow one
 site into a network of four. It looks like a dashboard and plays like a management game.
 
+**Play it live: [waretrack-theta.vercel.app](https://waretrack-theta.vercel.app)**
+
 ![The yard at Riverside Hub, with the shift panel, tracking and fleet cards around it](docs/screenshots/yard-en.png)
 
 Everything is simulated in the page: there is no server and no account. Progress is kept in the browser.
