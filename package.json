@@ -1,0 +1,49 @@
+{
+  "name": "waretrack",
+  "private": true,
+  "version": "2.0.0",
+  "description": "A 3D warehouse-yard management game: dispatch trucks, run forklifts, grow a logistics network. React, React Three Fiber and a deterministic simulation.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "single": "vite build --mode single && tsx scripts/assemble.ts",
+    "typecheck": "tsc",
+    "lint": "eslint .",
+    "test": "tsx tests/sim.check.ts && tsx tests/replay.check.ts && tsx tests/upgrade.check.ts && tsx tests/rules.check.ts && tsx tests/store.check.ts && tsx tests/catalog.check.ts && tsx tests/i18n.check.ts",
+    "par": "tsx scripts/parcheck.ts",
+    "check": "npm run typecheck && npm run lint && npm test && npm run build"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.1",
+    "@react-three/postprocessing": "^3.1.3",
+    "postprocessing": "^6.39.5",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "three": "^0.180.0",
+    "zustand": "^5.0.15"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^22.20.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.180.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "eslint": "^9.39.5",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "globals": "^16.5.0",
+    "jiti": "^2.7.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.71.1",
+    "vite": "^8.3.4"
+  }
+}
